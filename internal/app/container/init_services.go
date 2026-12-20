@@ -13,7 +13,7 @@ func NewServicesModule(
 {{- if index .Modules "postgres"}}
 	repos *Repositories,
 {{- end}}
-	) *Services {
+) *Services {
 	return &Services{
 		DummyService: dummyService.New(
 {{- if index .Modules "postgres"}}
