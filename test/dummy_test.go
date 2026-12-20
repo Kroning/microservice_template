@@ -105,6 +105,7 @@ func TestListDummies_ReturnsCreated(t *testing.T) {
 }
 
 {{- if index .Modules "postgres"}}
+
 func TestListDummies_Empty(t *testing.T) {
 	truncateDummy(t)
 

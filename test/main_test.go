@@ -102,7 +102,7 @@ func runTests(m *testing.M) int {
 		ctx,
 		&config.Config{},
 {{- if index .Modules "postgres"}}
-	testDB,
+		testDB,
 {{- end}}
 	)
 

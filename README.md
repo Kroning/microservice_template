@@ -1,6 +1,7 @@
 # microservice_template
 
 Change config.yaml and then generate service
+(don't forget to change the name of service in config.yaml!!!)
 ```
 go run generate.go -output ../folder-of-new-service
 ```
